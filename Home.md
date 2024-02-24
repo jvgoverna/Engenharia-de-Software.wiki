@@ -8,6 +8,7 @@
 - Após a confirmação do laudo médico o aplicativo fornecerá a compra dos medicamentos prescritos desde que eles sejam legais. O usuário na mesma página poderá realizar a compra dos medicamentos pagando de forma online (boleto, transferência, crédito, débito), em seguida após algum tempo os medicamentos chegarão na residência do usuário.
 
 
+
 > João Vitor Governatore - 24.122.027-6
 
 > Pedro Henrique Lega Kramer Costa
