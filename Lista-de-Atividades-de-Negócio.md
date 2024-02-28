@@ -9,4 +9,4 @@
 - Solicitação de envio do comprador para o cliente
 
 # Comprador (Dropshipping):
-- Envio do produto para o cliente
+- Envio do produto para o cliente, a partir do endereço cadastrado pelo cliente
