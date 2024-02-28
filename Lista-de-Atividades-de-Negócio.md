@@ -1,6 +1,6 @@
 # Cliente
 - Acessar o aplicativo e realizar um cadastro 
-- Enviar sua prescrição médica para empresa para sua validação
+- Enviar sua prescrição médica para a validação pela empresa
 - Compra do produto pela empresa
 
 # Empresa
