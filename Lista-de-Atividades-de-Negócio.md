@@ -4,6 +4,7 @@
 - Compra do produto pela empresa
 
 # Empresa
+- Verificação do cadastro
 - Validação da prescrição médica e possibilitara o cliente adquirir os produtos 
 - Solicitação de envio do comprador para o cliente
 
