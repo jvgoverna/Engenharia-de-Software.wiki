@@ -11,4 +11,4 @@
 
 > João Vitor Governatore - 24.122.027-6
 
-> Pedro Henrique Lega Kramer Costa
+> Pedro Henrique Lega Kramer Costa - 24.122.049-0
