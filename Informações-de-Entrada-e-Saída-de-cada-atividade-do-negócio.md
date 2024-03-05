@@ -1,6 +1,8 @@
 # Etapa 1: Validação do Pedido
 1.	Atividade: Disponibilização do Aplicativo
+
 •	Entrada: A empresa disponibilizará o aplicativo: Health Suplementos.
+
 •	Saída: O usuário interage com o aplicativo realizando o cadastro.
 
 2.	Atividade: Cadastro
