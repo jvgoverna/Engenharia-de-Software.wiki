@@ -10,4 +10,4 @@
 - Solicitação de envio do fornecedor para o cliente
 
 # Fornecedor (Dropshipping):
-- Envio do produto para o cliente, a partir do endereço cadastrado pelo cliente
+- Envio do produto para o cliente a partir do endereço cadastrado 
