@@ -4,9 +4,10 @@
 - Compra do produto pela empresa
 
 # Empresa
-- Verificação do cadastro
+- Disponibilização do aplicativo
+- Salvar os dados do usuário
 - Validação da prescrição médica que possibilitará o cliente adquirir os produtos 
-- Solicitação de envio do comprador para o cliente
+- Solicitação de envio do fornecedor para o cliente
 
-# Comprador (Dropshipping):
+# Fornecedor (Dropshipping):
 - Envio do produto para o cliente, a partir do endereço cadastrado pelo cliente
