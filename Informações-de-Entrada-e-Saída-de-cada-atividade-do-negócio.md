@@ -12,7 +12,9 @@
 •	Saída: Registro no sistema das informações do usuário e solicitação de Receituário médico.
 
 3.	Atividade: Envio da prescrição médica
+
 •	Entrada: Prescrição médica do usuário contendo os medicamentos, o motivo de uso e assinatura médica.
+
 •	Saída: Envio da prescrição para análise e validação.
 # Etapa 2: Compra e Entrega
 4.	Atividade: Liberação da interface de compra do pedido
@@ -20,13 +22,19 @@
 •	Saída: Notificação ao usuário a possibilidade de compra dos suplementos.
 
 5.	Atividade: Possiblidade de compra dos Suplementos
+
 •	Entrada: A compra dos suplementos pelo usuário.
+
 •	Saída: Requisição de compra para o sistema.
 
 6.	Atividade: Solicitação de compra
+
 •	Entrada: Solicitação de compra ao fornecedor (dropshipping).
+
 •	Saída: Atualização de status e acompanhamento do produto para o consumidor.
 
 7.	Atividade: Distribuição do produto
+
 •	Entrada: Ordem de compra da empresa.
+
 •	Saída: Entrega com nota fiscal do pedido em domicílio.
