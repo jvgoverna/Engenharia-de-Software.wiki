@@ -1,7 +1,7 @@
 # Cliente
 - Acessar o aplicativo e realizar um cadastro a partir do Nome, endereço, documento com foto e foto do usuário com o documento
 - Enviar sua prescrição médica para a validação pela empresa
-- Compra do produto pela empresa
+- Compra do produto
 
 # Empresa
 - Disponibilização do aplicativo
