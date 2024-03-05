@@ -18,7 +18,9 @@
 •	Saída: Envio da prescrição para análise e validação.
 # Etapa 2: Compra e Entrega
 4.	Atividade: Liberação da interface de compra do pedido
+
 •	Entrada: Liberação da interface de compra para o usuário.
+
 •	Saída: Notificação ao usuário a possibilidade de compra dos suplementos.
 
 5.	Atividade: Possiblidade de compra dos Suplementos
