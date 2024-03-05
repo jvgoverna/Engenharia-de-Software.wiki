@@ -7,6 +7,7 @@
 
 2.	Atividade: Cadastro
 •	Entrada: Informações previas do cliente (Nome, endereço, documento com foto e foto do usuário com o documento).
+
 •	Saída: Registro no sistema das informações do usuário e solicitação de Receituário médico.
 
 3.	Atividade: Envio da prescrição médica
