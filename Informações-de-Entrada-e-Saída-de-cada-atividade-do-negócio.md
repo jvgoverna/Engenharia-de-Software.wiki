@@ -1,4 +1,4 @@
-# Etapa 1: Validação do Pedido
+## Etapa 1: Validação do Pedido
 ### 1.	Atividade: Disponibilização do Aplicativo
 
 •	Entrada: A empresa disponibilizará o aplicativo: Health Suplementos.
@@ -16,7 +16,7 @@
 •	Entrada: Prescrição médica do usuário contendo os medicamentos, o motivo de uso e assinatura médica.
 
 •	Saída: Envio da prescrição para análise e validação.
-# Etapa 2: Compra e Entrega
+## Etapa 2: Compra e Entrega
 ### 4.	Atividade: Liberação da interface de compra do pedido
 
 •	Entrada: Liberação da interface de compra para o usuário.
