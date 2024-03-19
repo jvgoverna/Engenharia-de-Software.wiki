@@ -15,11 +15,11 @@
 
 •	Entrada: Prescrição médica do usuário contendo os medicamentos, o motivo de uso e assinatura médica.
 
-•	Saída: Envio da prescrição para análise e validação.
+•	Saída: Envio da prescrição médica para o nutricionista.
 
 ### 4.	Atividade: Validar a Prescrição médica
 
-•	Entrada: O nutricionista irá receber a prescrição médica do usuário
+•	Entrada: O nutricionista irá receber a prescrição médica do cliente
 
 •	Saída: O nutricionista realizará uma análise e validação da prescrição médica.
 
