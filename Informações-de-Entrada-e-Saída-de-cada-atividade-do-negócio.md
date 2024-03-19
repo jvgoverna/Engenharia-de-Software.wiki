@@ -47,8 +47,7 @@
 
 •	Saída: Liberação do pedido do fornecedor para o cliente.
 
-
-###9.  Atividade: Receber o produto
+### 9.  Atividade: Receber o produto
 •	Entrada: Notificar o cliente os dias de entrega do produto.
 
 •	Saída: Entrega com nota fiscal do pedido em domicílio.
