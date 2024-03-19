@@ -16,26 +16,33 @@
 •	Entrada: Prescrição médica do usuário contendo os medicamentos, o motivo de uso e assinatura médica.
 
 •	Saída: Envio da prescrição para análise e validação.
+
+### 4.	Atividade: Validar a Prescrição médica
+
+•	Entrada: O nutricionista irá receber a prescrição médica do usuário
+
+•	Saída: O nutricionista realizará uma análise e validação da prescrição médica.
+
 ## Etapa 2: Compra e Entrega
-### 4.	Atividade: Liberação da interface de compra do pedido
+### 5.	Atividade: Liberação da interface de compra do pedido
 
 •	Entrada: Liberação da interface de compra para o usuário.
 
 •	Saída: Notificação ao usuário a possibilidade de compra dos suplementos.
 
-### 5.	Atividade: Possiblidade de compra dos Suplementos
+### 6.	Atividade: Possiblidade de compra dos Suplementos
 
 •	Entrada: A compra dos suplementos pelo usuário.
 
 •	Saída: Requisição de compra para o sistema.
 
-### 6.	Atividade: Solicitação de compra
+### 7.	Atividade: Solicitação de compra
 
 •	Entrada: Solicitação de compra ao fornecedor (dropshipping).
 
 •	Saída: Atualização de status e acompanhamento do produto para o consumidor.
 
-### 7.	Atividade: Distribuição do produto
+### 8.	Atividade: Distribuição do produto
 
 •	Entrada: Ordem de compra da empresa.
 
