@@ -3,7 +3,7 @@
 
 •	Entrada: A empresa disponibilizará o aplicativo: Health Suplementos.
 
-•	Saída: O usuário interage com o aplicativo realizando o cadastro.
+•	Saída: O usuário interage com o aplicativo.
 
 ### 2.	Atividade: Cadastrar
 
@@ -43,11 +43,12 @@
 
 ### 8.	Atividade: Distribuição do produto
 
-•	Entrada: Recebimento da ordem de compra da empresa.
+•	Entrada: Envio do produto até a residencia.
 
-•	Saída: Liberação do pedido do fornecedor para o cliente.
+•	Saída: Notificação do tempo de espera até a chegada do produto.
 
 ### 9.  Atividade: Receber o produto
-•	Entrada: Notificar o cliente os dias de entrega do produto.
 
-•	Saída: Entrega com nota fiscal do pedido em domicílio.
+•	Entrada: Recebimento do produto pelo cliente.
+
+•	Saída: Consumo do produto.
