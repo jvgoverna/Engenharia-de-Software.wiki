@@ -2,3 +2,4 @@
 ![Foto de Quem Somos](https://github.com/jvgoverna/Engenharia-de-Software/blob/main/engenhariafoto1.PNG)
 
 # Cadastro/Login do usuário
+![Foto sobre o Cadastro/Login do usuário](https://github.com/jvgoverna/Engenharia-de-Software/blob/main/engenhariafoto2.PNG)
