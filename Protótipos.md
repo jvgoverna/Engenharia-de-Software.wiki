@@ -9,3 +9,6 @@
 
 # Receituário Invalidado / Validado e liberação da interface de compra (se aceito)
 ![Foto sobre a validação receituário](https://github.com/jvgoverna/Engenharia-de-Software/blob/main/engenhariafoto4.PNG)
+
+# Compra do produto/ Interface de Pagamento e Recebimento de notificação quando entregue
+![Foto sobre a compra do produto/ pagamento e notificação de entrega](https://github.com/jvgoverna/Engenharia-de-Software/blob/main/engenhariafoto5.PNG)
