@@ -23,4 +23,5 @@
 - Equipe de TI responsável pelo desenvolvimento e manutenção do sistema.
 - Parceiros do negócio (através do dropshipping).
 - Equipe de Marketing.
+- Equipe de Design do Aplicativo.
 - Concorrentes.
