@@ -7,7 +7,7 @@
 
 ### 2.	Atividade: Cadastrar
 
-•	Entrada: Informações prévias do cliente (Nome, endereço, documento com foto e foto do usuário com o documento).
+•	Entrada: Informações prévias do cliente (nome, sobrenome ,endereço, documento com foto e foto do usuário com o documento, e-mail, CPF, CEP).
 
 •	Saída: Registro no sistema das informações do usuário e solicitação de Receituário médico.
 
