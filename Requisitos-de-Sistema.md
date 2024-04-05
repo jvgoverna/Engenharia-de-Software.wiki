@@ -24,4 +24,3 @@
 - Parceiros do negócio (através do dropshipping).
 - Equipe de Marketing.
 - Equipe de Design do Aplicativo.
-- Concorrentes.
