@@ -17,7 +17,7 @@
 - RNF07: O sistema deve ser implementado usando a linguagem Java Script.
 
 # Stakeholders envolvidos no cenário do negócio
-- Clientes que desejam comprar seus medicamentos mediante laudo médico.
+- Clientes que desejam comprar suplementos
 - Nutricionistas responsáveis por validar ou não o laudo médico.
 - Equipe de TI responsável pelo desenvolvimento e manutenção do sistema.
 - Parceiros do negócio (através do dropshipping).
