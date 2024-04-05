@@ -15,7 +15,7 @@
 - O tempo de resposta das páginas deve ser adequado.
 - O sistema está disponível para celulares, sistema Ios, Android, Windows e Linux.
 - O aplicativo é capaz de lidar com um aumento de números de usuários sem comprometer o desempenho.
-- A integração com sistemas legados deve ser suportada.
+- Os dados dos clientes são salvos em um Banco de Dados.
 
 # Stakeholders envolvidos no cenário do negócio
 - Clientes que desejam comprar seus medicamentos mediante laudo médico.
