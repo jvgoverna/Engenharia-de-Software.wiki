@@ -1,10 +1,11 @@
 # Requisitos Funcionais
 - RF01: O sistema deve cadastrar o usuário com suas informações(nome, sobrenome ,endereço, documento com foto e foto do usuário com o documento, e-mail, CPF, CEP).
 - RF02: O sistema deve autenticar o login do usuário.
-- RF03: O sistema deve analisar e validar o receita médica através de um nutricionista.
-- RF04: O sistema deve mostrar os medicamentos presentes na receita médica.
-- RF05: O sistema deve cobrar o preço dos suplementos através da forma de pagamento escolhida.
-- RF06: O sistema deve emitir a ordem de compra ao fornecedor.
+- RF03: O sistema deve permitir que o usuário envie sua receita médica.
+- RF04: O sistema deve encaminhar a receita médica ao nutricionista.
+- RF05: O sistema deve mostrar os medicamentos presentes na receita médica.
+- RF06: O sistema deve cobrar o preço dos suplementos através da forma de pagamento escolhida.
+- RF07: O sistema deve emitir a ordem de compra ao fornecedor.
 
 # Requisitos Não Funcionais
 - RNF01: O sistema deve ser responsivo mesmo durante períodos de uso intenso (Não apresentar um tempo de resposta superior a 7 segundos).
@@ -17,7 +18,7 @@
 - RNF07: O sistema deve ser implementado usando a linguagem Java Script.
 
 # Stakeholders envolvidos no cenário do negócio
-- Clientes que desejam a facilidade de comprar suplementos.
+- Clientes: que desejam a facilidade de comprar suplementos.
 - Nutricionistas.
 - Equipe de TI.
 - Parceiros do negócio (através do dropshipping).
