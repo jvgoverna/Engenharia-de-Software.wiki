@@ -11,10 +11,10 @@
 - Armazenamento de dados de forma segura.
 - A interface deve ser intuitiva, fácil de utilizar e organizada de tal modo que os erros sejam minimizados.
 - O aplicativo deve estar disponível a todo o momento 99,99% (24/7)
-- O sistema está disponível para celulares, sistema Ios, Android, Windows e Linux.
-- O aplicativo é capaz de lidar com um aumento de números de usuários sem comprometer o desempenho.
 - O aplicativo deve obedecer a privacidade do usuário.
 - O tempo de resposta das páginas deve ser adequado.
+- O sistema está disponível para celulares, sistema Ios, Android, Windows e Linux.
+- O aplicativo é capaz de lidar com um aumento de números de usuários sem comprometer o desempenho.
 - A integração com sistemas legados deve ser suportada.
 
 # Stakeholders envolvidos no cenário do negócio
