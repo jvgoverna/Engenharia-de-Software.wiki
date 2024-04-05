@@ -1,5 +1,5 @@
 # Cliente
-- Acessar o aplicativo e realizar um cadastro a partir do Nome, endereço, documento com foto e foto do usuário com o documento
+- Acessar o aplicativo e realizar um cadastro a partir do nome, sobrenome ,endereço, documento com foto e foto do usuário com o documento, e-mail, CPF, CEP
 - Enviar sua prescrição médica para a validação pelo nutricionista
 - Seleciona o produto
 - Compra do produto
