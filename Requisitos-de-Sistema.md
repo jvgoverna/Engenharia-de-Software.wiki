@@ -7,7 +7,7 @@
 - RF06: O sistema deve emitir a ordem de compra ao fornecedor.
 
 # Requisitos Não Funcionais
-- RNF01: O sistema deve ser responsivo mesmo durante período de uso intenso (Não apresentar um tempo de resposta superior a 7 segundos).
+- RNF01: O sistema deve ser responsivo mesmo durante períodos de uso intenso (Não apresentar um tempo de resposta superior a 7 segundos).
 - RNF02: O sistema deve armazenar os dados do cliente de forma segura (Evitar que outras pessoas mal intencionadas tenham acesso aos dados dos clientes).
 **- RNF03: O sistema deve ter uma interface intuitiva, fácil de utilizar e organizada de tal modo que os erros sejam minimizados.
 - RNF03: O sistema deve estar disponível a todo o momento 24/7 (Pois o cliente pode adquirir os produtos a qualquer momento).
