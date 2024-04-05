@@ -1,5 +1,5 @@
 # Requisitos Funcionais
-- RF01: O sistema deve cadastrar o usuário com suas informações(nome, sobrenome ,endereço, documento com foto e foto do usuário com o documento, e-mail, CPF, CEP).
+- RF01: O sistema deve cadastrar o usuário com suas informações (nome, sobrenome ,endereço, documento com foto e foto do usuário com o documento, e-mail, CPF, CEP).
 - RF02: O sistema deve autenticar o login do usuário.
 - RF03: O sistema deve permitir que o usuário envie sua receita médica.
 - RF04: O sistema deve encaminhar a receita médica ao nutricionista.
