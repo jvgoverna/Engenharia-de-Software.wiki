@@ -1,5 +1,5 @@
 # Requisitos Funcionais
-- Registro do usuário o usuário pode se cadastrar oferecendo informações sobre ele (nome, sobrenome ,endereço, documento com foto e foto do usuário com o documento, e-mail, CPF, CEP).
+- O usuário pode se cadastrar oferecendo informações sobre ele (nome, sobrenome ,endereço, documento com foto e foto do usuário com o documento, e-mail, CPF, CEP).
 - Autenticação do usuário (acessar o aplicativo utilizando seu login e senha cadastradas).
 - O cliente realiza a inserção de seu lado médico no aplicativo.
 - Visualização dos medicamentos.
