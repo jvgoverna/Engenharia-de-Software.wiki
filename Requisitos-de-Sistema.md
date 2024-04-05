@@ -15,6 +15,7 @@
 - O aplicativo é capaz de lidar com um aumento de números de usuários sem comprometer o desempenho.
 - O aplicativo deve obedecer a privacidade do usuário.
 - O tempo de resposta das páginas deve ser adequado.
+- A integração com sistemas legados deve ser suportada.
 
 # Stakeholders envolvidos no cenário do negócio
 - Clientes que desejam comprar seus medicamentos mediante laudo médico.
