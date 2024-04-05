@@ -1,21 +1,20 @@
 # Requisitos Funcionais
-- O usuário pode se cadastrar oferecendo informações sobre ele (nome, sobrenome ,endereço, documento com foto e foto do usuário com o documento, e-mail, CPF, CEP).
-- Autenticação do usuário (acessar o aplicativo utilizando seu login e senha cadastrada).
-- O cliente realiza a inserção de seu lado médico no aplicativo.
-- Visualização dos medicamentos.
-- Quando a transação é aprovada a ordem de compra é validada e o custo dessa compra é incluída em sua conta do banco.
-- Se a compra for feita pelo cartão de crédito ou débito sua validade é validada.
+- RF01: O sistema deve cadastrar o usuário com suas informações(nome, sobrenome ,endereço, documento com foto e foto do usuário com o documento, e-mail, CPF, CEP).
+- RF02: O sistema deve autenticar o login do usuário.
+- RF03: O sistema deve analisar e validar o receita médica através de um nutricionista.
+- RF04: O sistema deve mostrar os medicamentos presentes na receita médica.
+- RF05: O sistema deve cobrar o preço dos suplementos através da forma de pagamento escolhida.
+- RF06: O sistema deve emitir a ordem de compra ao fornecedor.
 
 # Requisitos Não Funcionais
-- O aplicativo deve ser responsivo mesmo durante período de uso intenso.
-- Armazenamento de dados de forma segura.
-- A interface deve ser intuitiva, fácil de utilizar e organizada de tal modo que os erros sejam minimizados.
-- O aplicativo deve estar disponível a todo o momento 99,99% (24/7)
-- O aplicativo deve obedecer a privacidade do usuário.
-- O tempo de resposta das páginas deve ser adequado.
-- O sistema está disponível para celulares, sistema Ios, Android, Windows e Linux.
-- O aplicativo é capaz de lidar com um aumento de números de usuários sem comprometer o desempenho.
-- Os dados dos clientes são salvos em um Banco de Dados.
+- RNF01: O sistema deve ser responsivo mesmo durante período de uso intenso (Não apresentar um tempo de resposta superior a 7 segundos).
+- RNF02: O sistema deve armazenar os dados do cliente de forma segura (Evitar que outras pessoas mal intencionadas tenham acesso aos dados dos clientes).
+**- RNF03: O sistema deve ter uma interface intuitiva, fácil de utilizar e organizada de tal modo que os erros sejam minimizados.
+- RNF03: O sistema deve estar disponível a todo o momento 24/7 (Pois o cliente pode adquirir os produtos a qualquer momento).
+- RNF04: O sistema deve obedecer a privacidade do usuário (Não compartilhar informações com terceiros).
+- RNF05: O sistema deve estar disponível para diferentes sistemas operacionais: Ios, Android e Linux.
+- RNF06: O sistema deve ser capaz de lidar com um aumento de números de usuários sem comprometer o desempenho (Armazenar os dados em um servidor com alta capacidade de armazenamento). 
+- RNF07: O sistema deve ser implementado usando a linguagem Java Script.
 
 # Stakeholders envolvidos no cenário do negócio
 - Clientes que desejam comprar seus medicamentos mediante laudo médico.
