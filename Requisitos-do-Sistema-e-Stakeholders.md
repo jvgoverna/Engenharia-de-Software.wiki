@@ -18,9 +18,7 @@
 - RNF07: O sistema deve ser implementado usando a linguagem Java Script.
 
 # Stakeholders envolvidos no cenário do negócio
-- Clientes: que desejam a facilidade de comprar suplementos.
-- Nutricionistas.
-- Equipe de TI.
-- Parceiros do negócio (através do dropshipping).
-- Equipe de Marketing.
-- Equipe de Design do Aplicativo.
+- Clientes (desejam ter facilidade e segurança na compra de suplementos)
+- Nutricionistas (adquiri oportunidade de trabalhar na empresa validando laudos (experiência profissional))
+- Equipe de TI. (realizar a construção do aplicativo e manutenção de rotina do mesmo)
+- Parceiros do negócio através do dropshipping (adquiri consumidores de seus produtos, aumentando a renda).
