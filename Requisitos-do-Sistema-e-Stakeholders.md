@@ -3,7 +3,7 @@
 - RF02: O sistema deve autenticar o login do usuário.
 - RF03: O sistema deve permitir que o usuário envie sua receita médica.
 - RF04: O sistema deve encaminhar a receita médica ao nutricionista.
-- RF05: O sistema deve mostrar os suplementos para compra presentes na receita médica.
+- RF05: O sistema deve mostrar os suplementos para compra conforme indicados na receita médica.
 - RF06: O sistema deve cobrar o preço dos suplementos através da forma de pagamento escolhida.
 - RF07: O sistema deve emitir a ordem de compra ao fornecedor.
 
