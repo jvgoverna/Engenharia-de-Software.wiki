@@ -1,5 +1,5 @@
 # Diagrama de Casos de Uso
-![Casos de Uso](https://github.com/jvgoverna/Engenharia-de-Software/blob/main/Casos%20de%20Uso.png)
+![Casos de Uso](https://github.com/jvgoverna/Engenharia-de-Software/blob/main/Captura%20de%20tela%202024-04-26%20175404.png)
 # Tabela de Rastreabilidade
 
 | Requisitos Funcionais    | Casos de Uso  |
