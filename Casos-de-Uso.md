@@ -5,5 +5,5 @@
 | Requisitos Funcionais    | Casos de Uso  |
 | -------------            | ------------- |
 | RF 01                    | UC 01         |
- ---------------             -------------
+| --- | --- |
 | Content Cell             | Content Cell  |
