@@ -7,8 +7,7 @@
 | RF 01                    | UC 01         |
 | RF 02                    | UC 02         |
 | RF 03,RF 04              | UC 03         |
-| RF 05, RF 06             | UC 04         |
-| RF 07                    | UC 05         |
+| RF 05, RF 06, RF 07             | UC 04         |
 
 # Especificação dos Casos de Uso
 | Especificação dos Casos de Usos |Descrição         |
