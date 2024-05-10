@@ -19,8 +19,8 @@
 | Pré - Condição                  |                  |
 | Pós Condição                    |                  |
 | Fluxo Principal                 |Cadastro Válido<br> 1ºPasso: O cliente criará seu cadastro a partir de seus dados pessoais inseridos no formulário <br> 2ºPasso: O sistema irá verificar as informações cadastradas pelo usuário <br> 3ºPasso: O sistema criará um perfil para o cliente com os dados de login e senha inseridos|
-| Fluxo Alternativo               |Cadastro Inválido <br> 1ºPasso: O cliente criará seu cadastro a partir de seus dados pessoais inseridos no formulário <br> 2ºPasso: O sistema irá verificar as informações cadastradas pelo usuário <br> 3ºPasso: O sistema detecta que as credenciais inseridas pelo usuário são inválidas. <br> 4º Passo: O sistema não cria o perfil do usuário|
-| Fluxo de Exceção                |                  |
+| Fluxo Alternativo               |                   |
+| Fluxo de Exceção                |Cadastro Inválido <br> 1ºPasso: O cliente criará seu cadastro a partir de seus dados pessoais inseridos no formulário <br> 2ºPasso: O sistema irá verificar as informações cadastradas pelo usuário <br> 3ºPasso: O sistema detecta que as credenciais inseridas pelo usuário são inválidas. <br> 4º Passo: O sistema não cria o perfil do usuário |
 
 <br>
 <br>
@@ -33,8 +33,8 @@
 | Pré - Condição                  | Possuir um cadastro                 |
 | Pós Condição                    |                  |
 | Fluxo Principal                 | Login Válido <br> 1ºPasso: O cliente insere os dados para o login <br> 2ºPasso: O sistema verifica se os dados inseridos foram cadastrados <br> 3ºPasso: O sistema libera o acesso as funcionalidades do aplicativo |
-| Fluxo Alternativo               | Login Inválido <br> 1ºPasso: O cliente insere os dados para o login <br> 2ºPasso: O sistema verifica se os dados inseridos foram cadastrados <br> 3ºPasso: Os dados inseridos não existem no sistema, então o sistema não libera acesso as funcionalidades do aplicativo |
-| Fluxo de Exceção                |                  |
+| Fluxo Alternativo               |                  |
+| Fluxo de Exceção                | Login Inválido <br> 1ºPasso: O cliente insere os dados para o login <br> 2ºPasso: O sistema verifica se os dados inseridos foram cadastrados <br> 3ºPasso: Os dados inseridos não existem no sistema, então o sistema não libera acesso as funcionalidades do aplicativo                 |
 
 <br>
 <br>
