@@ -59,9 +59,9 @@
 | Atores                          | Cliente e Sistema de Pagamento                 |
 | Pré - Condição                  | Receita Médica Validada                 |
 | Pós Condição                    | Enviar mensagem ao fornecedor                 |
-| Fluxo Principal                 | Compra Aprovada <br> 1ºPasso: O sistema mostra um catálogo de compras apenas com os suplementos presentes na receita médica <br> 2ºPasso: O cliente escolhe os suplementos desejados <br> 3º Passo: O sistema de pagamento disponibiliza ao cliente o pagamento a escolha <br> 4ºPasso: O cliente escolhe a forma de pagamento e preenche os campos com os dados solicitados<br> 5ºPasso: O sistema de pagamento aprova a transação|
+| Fluxo Principal                 | Compra Aprovada <br> 1ºPasso: O sistema mostra um catálogo de compras apenas com os suplementos presentes na receita médica <br> 2ºPasso: O cliente escolhe os suplementos desejados <br> 3º Passo: O sistema disponibiliza ao cliente as opções de pagamento <br> 4ºPasso: O cliente escolhe a forma de pagamento e preenche os campos com os dados solicitados<br> 5ºPasso: O sistema de pagamento aprova a transação|
 | Fluxo Alternativo               |                  |
-| Fluxo de Exceção                |                  |
+| Fluxo de Exceção                | Compra Reprovada <br> 1ºPasso: O sistema mostra um catálogo de compras apenas com os suplementos presentes na receita médica <br> 2ºPasso: O cliente escolhe os suplementos desejados <br> 3º Passo: O sistema disponibiliza ao cliente as opções de pagamento <br> 4ºPasso: O cliente escolhe a forma de pagamento e preenche os campos com os dados solicitados<br> 5º Passo: O sistema identifica um erro no preenchimento dos campos e cancela a compra|
 
 
 
