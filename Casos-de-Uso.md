@@ -16,7 +16,7 @@
 | Função                          | Cadastrar O paciente no sistema|
 | Atores                          | Cliente                 |
 | Pré - Condição                  |                  |
-| Pós Condição                    |                  |
+| Pós - Condição                    |                  |
 | Fluxo Principal                 |Cadastro Válido<br> 1ºPasso: O cliente criará seu cadastro a partir de seus dados pessoais inseridos no formulário <br> 2ºPasso: O sistema irá verificar as informações cadastradas pelo usuário <br> 3ºPasso: O sistema criará um perfil para o cliente com os dados de login e senha inseridos|
 | Fluxo Alternativo               |                   |
 | Fluxo de Exceção                |Cadastro Inválido <br> 1ºPasso: O cliente criará seu cadastro a partir de seus dados pessoais inseridos no formulário <br> 2ºPasso: O sistema irá verificar as informações cadastradas pelo usuário <br> 3ºPasso: O sistema detecta que as credenciais inseridas pelo usuário são inválidas. <br> 4º Passo: O sistema não cria o perfil do usuário |
@@ -30,7 +30,7 @@
 | Função                          | Acesso as funções do aplicativo     |
 | Atores                          | Cliente                 |
 | Pré - Condição                  | Possuir um cadastro                 |
-| Pós Condição                    |                  |
+| Pós - Condição                    |                  |
 | Fluxo Principal                 | Login Válido <br> 1ºPasso: O cliente insere os dados para o login <br> 2ºPasso: O sistema verifica se os dados inseridos foram cadastrados <br> 3ºPasso: O sistema libera o acesso as funcionalidades do aplicativo |
 | Fluxo Alternativo               |                  |
 | Fluxo de Exceção                | Login Inválido <br> 1ºPasso: O cliente insere os dados para o login <br> 2ºPasso: O sistema verifica se os dados inseridos foram cadastrados <br> 3ºPasso: Os dados inseridos não existem no sistema, então o sistema não libera acesso as funcionalidades do aplicativo                 |
@@ -44,7 +44,7 @@
 | Função                          | Receber e validar a receita médica do usuário|
 | Atores                          | Cliente e Nutricionista                |
 | Pré - Condição                  | Realização do Login                 |
-| Pós Condição                    |                  |
+| Pós - Condição                    |                  |
 | Fluxo Principal                 | Validação da Receita Médica <br> 1ºPasso: O usuário encaminhará a receita médica ao sistema a partir de uma foto <br> 2ºPasso:O sistema irá encaminhar a receita médica a um nutricionista por e-mail<br> 3ºPasso: O Nutricionista verificará a receita médica e validará a mesma <br> 4ºPasso: O sistema será informado que a receita médica é valida <br> 5ºPasso: O sistema informará por e-mail (inserido no cadastro) que a receita médica foi validada|
 | Fluxo Alternativo               |                  |
 | Fluxo de Exceção                |Invalidação da Receita Médica <br> 1ºPasso: O usuário encaminhará a receita médica ao sistema a partir de uma foto <br> 2ºPasso: O sistema irá encaminhar a receita médica a um nutricionista por e-mail <br> 3ºPasso: O Nutricionista verificará a receita médica e invalidará a mesma <br> 4ºPasso: O sistema será informado que a receita médica é inválida <br> 5ºPasso: O sistema informará por e-mail (inserido no cadastro) que a receita médica foi invalidada|
@@ -58,7 +58,7 @@
 | Função                          | Escolha e Compra dos Suplementos pelo Cliente|
 | Atores                          | Cliente e Sistema de Pagamento                 |
 | Pré - Condição                  | Receita Médica Validada                 |
-| Pós Condição                    | Enviar mensagem ao fornecedor                 |
+| Pós - Condição                    | Enviar mensagem ao fornecedor                 |
 | Fluxo Principal                 | Compra Aprovada <br> 1ºPasso: O sistema mostra um catálogo de compras apenas com os suplementos presentes na receita médica <br> 2ºPasso: O cliente escolhe os suplementos desejados <br> 3º Passo: O sistema disponibiliza ao cliente as opções de pagamento <br> 4ºPasso: O cliente escolhe a forma de pagamento e preenche os campos com os dados solicitados<br> 5ºPasso: O sistema de pagamento aprova a transação|
 | Fluxo Alternativo               |                  |
 | Fluxo de Exceção                | Compra Reprovada <br> 1ºPasso: O sistema mostra um catálogo de compras apenas com os suplementos presentes na receita médica <br> 2ºPasso: O cliente escolhe os suplementos desejados <br> 3º Passo: O sistema disponibiliza ao cliente as opções de pagamento <br> 4ºPasso: O cliente escolhe a forma de pagamento e preenche os campos com os dados solicitados<br> 5º Passo: O sistema identifica um erro no preenchimento dos campos e cancela a compra|
