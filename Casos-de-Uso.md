@@ -64,19 +64,6 @@
 | Fluxo Alternativo               |                  |
 | Fluxo de Exceção                |                  |
 
-<br>
-<br>
-
-| Especificação dos Casos de Usos |Descrição         |
-| -------------                   | -------------    |
-| Identificação                   | UC-05 Distribuir Produto                 |
-| Função                          | Distribuir o Produto ao Cliente|
-| Atores                          | Fornecedor (Dropshipping)                |
-| Pré - Condição                  | Pagamento Efetuado com Sucesso                 |
-| Pós Condição                    | O sistema atualizará o status do produto                 |
-| Fluxo Principal                 | Distribuição do Produto <br> 1ºPasso: O fornecedor envia o produto ao endereço do cliente <br> 2ºPasso: O cliente recebe o Produto                  |
-| Fluxo Alternativo               |                  |
-| Fluxo de Exceção                |                  |
 
 
 
