@@ -45,9 +45,9 @@
 | Atores                          | Cliente e Nutricionista                |
 | Pré - Condição                  | Realização do Login                 |
 | Pós Condição                    |                  |
-| Fluxo Principal                 | Validação da Receita Médica <br> 1ºPasso: O usuário encaminhará a receita médica ao sistema <br> 2ºPasso:O sistema irá encaminhar a receita médica a um nutricionista.<br> 3ºPasso: O Nutricionista verificará a receita médica e validará a mesma <br> 4ºPasso: O sistema será informado que a receita médica é valida e prosseguirá para a compra dos suplementos|
+| Fluxo Principal                 | Validação da Receita Médica <br> 1ºPasso: O usuário encaminhará a receita médica ao sistema a partir de uma foto <br> 2ºPasso:O sistema irá encaminhar a receita médica a um nutricionista por e-mail<br> 3ºPasso: O Nutricionista verificará a receita médica e validará a mesma <br> 4ºPasso: O sistema será informado que a receita médica é valida <br> 5ºPasso: O sistema informará por e-mail (inserido no cadastro) que a receita médica foi validada|
 | Fluxo Alternativo               |                  |
-| Fluxo de Exceção                |Invalidação da Receita Médica <br> 1ºPasso: O usuário encaminhará a receita médica ao sistema <br> 2ºPasso: O sistema irá encaminhar a receita médica a um nutricionista <br> 3ºPasso: O Nutricionista verificará a receita médica e invalidará a mesma <br> 4ºPasso: O sistema será informado que a receita médica é inválida <br> 5ºPasso: O sistema informará por e-mail (inserido no cadastro) que a receita médica foi invalidada<br>6ºPasso: O Cliente terá que repetir o UC-03 até a validação                  |
+| Fluxo de Exceção                |Invalidação da Receita Médica <br> 1ºPasso: O usuário encaminhará a receita médica ao sistema a partir de uma foto <br> 2ºPasso: O sistema irá encaminhar a receita médica a um nutricionista por e-mail <br> 3ºPasso: O Nutricionista verificará a receita médica e invalidará a mesma <br> 4ºPasso: O sistema será informado que a receita médica é inválida <br> 5ºPasso: O sistema informará por e-mail (inserido no cadastro) que a receita médica foi invalidada<br>6ºPasso: O Cliente terá que repetir o UC-03 até a validação                  |
 
 <br>
 <br>
