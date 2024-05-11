@@ -7,7 +7,7 @@
 | RF 01                    | UC 01         |
 | RF 02                    | UC 02         |
 | RF 03,RF 04              | UC 03         |
-| RF 05, RF 06, RF 07             | UC 04         |
+| RF 05, RF 06, RF 07      | UC 04         |
 
 <br>
 
@@ -21,7 +21,7 @@
 | Pós - Condição                    |                  |
 | Fluxo Principal                 |Cadastro Válido<br> 1ºPasso: O cliente criará seu cadastro a partir de seus dados pessoais inseridos no formulário <br> 2ºPasso: O sistema irá verificar as informações cadastradas pelo usuário <br> 3ºPasso: O sistema criará um perfil para o cliente com os dados de login e senha inseridos|
 | Fluxo Alternativo               |                   |
-| Fluxo de Exceção                |Cadastro Inválido <br> 1ºPasso: O cliente criará seu cadastro a partir de seus dados pessoais inseridos no formulário <br> 2ºPasso: O sistema irá verificar as informações cadastradas pelo usuário <br> 3ºPasso: O sistema detecta que as credenciais inseridas pelo usuário são inválidas. <br> 4º Passo: O sistema não cria o perfil do usuário |
+| Fluxo de Exceção                |Cadastro Inválido <br> 1ºPasso: O cliente criará seu cadastro a partir de seus dados pessoais inseridos no formulário <br> 2ºPasso: O sistema irá verificar as informações cadastradas pelo cliente <br> 3ºPasso: O sistema detecta que as credenciais inseridas pelo cliente são inválidas. <br> 4º Passo: O sistema não cria o perfil do cliente |
 
 <br>
 <br>
@@ -43,13 +43,13 @@
 | Especificação dos Casos de Usos |Descrição         |
 | -------------                   | -------------    |
 | Identificação                   | UC-03: Enviar Receita Médica                 |
-| Função                          | Receber e validar a receita médica do usuário|
+| Função                          | Receber e validar a receita médica do cliente|
 | Atores                          | Cliente e Nutricionista                |
 | Pré - Condição                  | Realização do Login                 |
 | Pós - Condição                  | O sistema disponibilizará os suplementos para compra, conforme descritos na receita médica                  |
-| Fluxo Principal                 | Validação da Receita Médica <br> 1ºPasso: O usuário encaminhará a receita médica ao sistema a partir de uma foto <br> 2ºPasso: O sistema irá encaminhar a receita médica a um nutricionista por e-mail<br> 3ºPasso: O Nutricionista verificará a receita médica e validará a mesma <br> 4ºPasso: O sistema será informado que a receita médica é valida <br> 5ºPasso: O sistema informará por e-mail (inserido no cadastro) ao cliente que a receita médica foi validada|
+| Fluxo Principal                 | Validação da Receita Médica <br> 1ºPasso: O cliente encaminhará a receita médica ao sistema a partir de uma foto <br> 2ºPasso: O sistema irá encaminhar a receita médica a um nutricionista por e-mail<br> 3ºPasso: O Nutricionista verificará a receita médica e validará a mesma <br> 4ºPasso: O sistema será informado que a receita médica é valida <br> 5ºPasso: O sistema informará por e-mail (inserido no cadastro) ao cliente que a receita médica foi validada|
 | Fluxo Alternativo               |                  |
-| Fluxo de Exceção                |Invalidação da Receita Médica <br> 1ºPasso: O usuário encaminhará a receita médica ao sistema a partir de uma foto <br> 2ºPasso: O sistema irá encaminhar a receita médica a um nutricionista por e-mail <br> 3ºPasso: O Nutricionista verificará a receita médica e invalidará a mesma <br> 4ºPasso: O sistema será informado que a receita médica é inválida <br> 5ºPasso: O sistema informará por e-mail (inserido no cadastro) ao cliente que a receita médica foi invalidada|
+| Fluxo de Exceção                |Invalidação da Receita Médica <br> 1ºPasso: O cliente encaminhará a receita médica ao sistema a partir de uma foto <br> 2ºPasso: O sistema irá encaminhar a receita médica a um nutricionista por e-mail <br> 3ºPasso: O Nutricionista verificará a receita médica e invalidará a mesma <br> 4ºPasso: O sistema será informado que a receita médica é inválida <br> 5ºPasso: O sistema informará por e-mail (inserido no cadastro) ao cliente que a receita médica foi invalidada|
 
 <br>
 <br>
