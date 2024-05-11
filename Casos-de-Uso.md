@@ -10,7 +10,6 @@
 | RF 05, RF 06, RF 07             | UC 04         |
 
 <br>
-<br>
 
 # Especificação dos Casos de Uso
 | Especificação dos Casos de Usos |Descrição         |
