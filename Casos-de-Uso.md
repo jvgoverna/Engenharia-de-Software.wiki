@@ -19,7 +19,7 @@
 | Atores                          | Cliente                 |
 | Pré - Condição                  |                  |
 | Pós - Condição                    |                  |
-| Fluxo Principal                 |Cadastro Válido<br> 1ºPasso: O cliente criará seu cadastro a partir de seus dados pessoais inseridos no formulário <br> 2ºPasso: O sistema irá verificar as informações cadastradas pelo usuário <br> 3ºPasso: O sistema criará um perfil para o cliente com os dados de login e senha inseridos|
+| Fluxo Principal                 |Cadastro Válido<br> 1ºPasso: O cliente criará seu cadastro a partir de seus dados pessoais inseridos no formulário <br> 2ºPasso: O sistema irá verificar as informações cadastradas pelo cliente <br> 3ºPasso: O sistema criará um perfil para o cliente com os dados de login e senha inseridos|
 | Fluxo Alternativo               |                   |
 | Fluxo de Exceção                |Cadastro Inválido <br> 1ºPasso: O cliente criará seu cadastro a partir de seus dados pessoais inseridos no formulário <br> 2ºPasso: O sistema irá verificar as informações cadastradas pelo cliente <br> 3ºPasso: O sistema detecta que as credenciais inseridas pelo cliente são inválidas. <br> 4º Passo: O sistema não cria o perfil do cliente |
 
