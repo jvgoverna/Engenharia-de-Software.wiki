@@ -47,9 +47,9 @@
 | Atores                          | Cliente e Nutricionista                |
 | Pré - Condição                  | Realização do Login                 |
 | Pós - Condição                  | O sistema disponibilizará os suplementos para compra, conforme descritos na receita médica                  |
-| Fluxo Principal                 | Validação da Receita Médica <br> 1ºPasso: O usuário encaminhará a receita médica ao sistema a partir de uma foto <br> 2ºPasso: O sistema irá encaminhar a receita médica a um nutricionista por e-mail<br> 3ºPasso: O Nutricionista verificará a receita médica e validará a mesma <br> 4ºPasso: O sistema será informado que a receita médica é valida <br> 5ºPasso: O sistema informará por e-mail (inserido no cadastro) que a receita médica foi validada|
+| Fluxo Principal                 | Validação da Receita Médica <br> 1ºPasso: O usuário encaminhará a receita médica ao sistema a partir de uma foto <br> 2ºPasso: O sistema irá encaminhar a receita médica a um nutricionista por e-mail<br> 3ºPasso: O Nutricionista verificará a receita médica e validará a mesma <br> 4ºPasso: O sistema será informado que a receita médica é valida <br> 5ºPasso: O sistema informará por e-mail (inserido no cadastro) ao cliente que a receita médica foi validada|
 | Fluxo Alternativo               |                  |
-| Fluxo de Exceção                |Invalidação da Receita Médica <br> 1ºPasso: O usuário encaminhará a receita médica ao sistema a partir de uma foto <br> 2ºPasso: O sistema irá encaminhar a receita médica a um nutricionista por e-mail <br> 3ºPasso: O Nutricionista verificará a receita médica e invalidará a mesma <br> 4ºPasso: O sistema será informado que a receita médica é inválida <br> 5ºPasso: O sistema informará por e-mail (inserido no cadastro) que a receita médica foi invalidada|
+| Fluxo de Exceção                |Invalidação da Receita Médica <br> 1ºPasso: O usuário encaminhará a receita médica ao sistema a partir de uma foto <br> 2ºPasso: O sistema irá encaminhar a receita médica a um nutricionista por e-mail <br> 3ºPasso: O Nutricionista verificará a receita médica e invalidará a mesma <br> 4ºPasso: O sistema será informado que a receita médica é inválida <br> 5ºPasso: O sistema informará por e-mail (inserido no cadastro) ao cliente que a receita médica foi invalidada|
 
 <br>
 <br>
