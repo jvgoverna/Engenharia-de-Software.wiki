@@ -1,5 +1,5 @@
 # Modelo de Domínio
-![Modelo de Domínio](https://github.com/jvgoverna/Engenharia-de-Software/blob/main/Captura%20de%20tela%202024-05-17%20185620.png)
+![Modelo de Domínio](https://github.com/jvgoverna/Engenharia-de-Software/blob/main/Captura%20de%20tela%202024-05-17%20185941.png)
 
 
 # Dicionário de Dados
