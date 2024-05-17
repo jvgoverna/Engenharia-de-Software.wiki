@@ -7,13 +7,13 @@
 ## 1 - Classe Cliente:
 <ul>
 <li> Descrição dos dados: Atributos utilizados para realização do cadastro no aplicativo.
-<li> Descrição dos relacionamentos: O cliente deve adquirir uma receita médica para realizar a compra do produto, assim como ele deve efetuar  a compra para adquiri-lo.
+<li> Descrição dos relacionamentos: O cliente deve adquirir uma receita médica para realizar a compra do produto.
 </ul>
 
 ## 2 - Classe Receita Médica:
 <ul>
 <li> Descrição dos dados: Atributos prescritos na receita médica.
-<li> Descrição dos relacionamentos: O cliente requere uma receita médica, para assim ser validada pelo nutricionista e permitir a aquisição dos suplementos através do pagamento.
+<li> Descrição dos relacionamentos: O cliente requere uma receita médica, para assim ser validada pelo nutricionista e permitir a aquisição dos suplementos.
 </ul>
 
 ## 3 - Classe Nutricionista:
