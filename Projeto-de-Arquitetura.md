@@ -1,3 +1,3 @@
 # Diagrama
 
-![](https://github.com/jvgoverna/Engenharia-de-Software/blob/main/diagrama_arqutetura.PNG)
+![](https://github.com/jvgoverna/Engenharia-de-Software/blob/main/diagrama_arquitetura.PNG)
